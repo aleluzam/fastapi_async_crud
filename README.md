@@ -143,7 +143,7 @@ pytest --cov=app tests/
 
 ## Author
 
-*   **Brayan Diaz C** - *Initial Work* - [aleluzam](https://github.com/aleluzam)
+*   **Alejandro Luzardo** - *Initial Work* - [aleluzam](https://github.com/aleluzam)
 
 ---
 
@@ -164,4 +164,3 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 5. Open a Pull Request
 
 ---
-Built by [Brayan Diaz C](https://github.com/aleluzam)
